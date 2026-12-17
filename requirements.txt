@@ -2,4 +2,4 @@ geojson==3.3.0
 matplotlib==3.10.9
 netcdf4==1.7.3
 numpy==2.4.6
-setuptools==82.0.1
+setuptools==84.1.0
